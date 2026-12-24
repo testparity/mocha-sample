@@ -16,7 +16,7 @@ No coverage result is committed. NYC emits one Clover report per isolated Mocha 
 | --- | --- | ---: | ---: | ---: | --- |
 | `code/src/greeting.js` | `code/tests/greeting.spec.js` | 85.71% | 42.86% | 1 | Global coverage hides that another test covers half of the exercised operations. |
 | `code/src/discount.js` | `code/tests/discount.spec.js` | 100% | 100% | 0 | The matching test owns this file's coverage. |
-| Project total | - | 88.89% | - | - | Global coverage is healthy while one file still needs better direct tests. |
+| Project total | - | 90% | - | - | Global coverage is healthy while one file still needs better direct tests. |
 
 Parity enforces these thresholds in `parity.yaml`:
 
@@ -47,7 +47,7 @@ Expected highlights from the JSON output:
 
 - `greeting.js`: `minimum-coverage = 85.71%`, `matched-coverage = 42.86%`, `coverage-attribution = 2|1`.
 - `discount.js`: `minimum-coverage = 100%`, `matched-coverage = 100%`, `coverage-attribution = 1|0`.
-- `global_coverage = 88.89` and `passed = true`.
+- `global_coverage = 90` and `passed = true`.
 
 ## CI
 
